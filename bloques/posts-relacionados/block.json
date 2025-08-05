@@ -1,0 +1,12 @@
+{
+  "apiVersion": 2,
+  "name": "mundoobrero/posts-relacionados",
+  "title": "Posts Relacionados",
+  "category": "widgets",
+  "icon": "admin-links",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

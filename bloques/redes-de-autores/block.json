@@ -1,0 +1,9 @@
+{
+  "apiVersion": 2,
+  "name": "mundoobrero/redes-de-autores",
+  "title": "Redes de Autores",
+  "category": "widgets",
+  "icon": "twitter",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

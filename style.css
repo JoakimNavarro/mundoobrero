@@ -1,0 +1,732 @@
+/*
+Theme Name: mundoobrero
+Theme URI: 
+Author: Joakim Navarro
+Author URI: 
+Description: Tema oficial de Mundo Obrero, el periódico digital del PCE.
+Requires at least: 6.8
+Tested up to: 6.8
+Requires PHP: 5.7
+Version: 
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: mundoobrero
+Tags: 
+*/
+
+.oculto { display: none !important; }
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* HEADER / CABECERA GLOBAL */
+
+header {
+    position: sticky !important;
+    z-index: 999;
+    top: 0;
+    background-color: white;
+  }
+
+/* Logo inicial */
+.wp-block-site-logo {
+    transition: transform 0.3s ease-in-out;
+    transform-origin: left center;
+}
+
+/* Logo reducido cuando hay scroll */
+header.scrolled .wp-block-site-logo {
+    transform: scale(0.5);
+}
+
+
+/* Por defecto, ocultamos el logo de móvil/tablet */
+.logo-y-menu-movil {
+  display: none !important;
+  text-transform: uppercase !important;
+}
+
+.top-menu-movil {
+	text-transform: uppercase !important;
+}
+
+.borde-cabecera {
+	width: 92%;
+	margin: 20px auto 10px auto;
+}
+
+
+/* En tablet/móvil (ej. < 992px), ocultar el logo de PC y mostrar el de móvil */
+@media (max-width: 992px) {
+  header {
+    width: 100%;
+  }
+  .wp-container-core-group-is-layout-990f8f10 {
+    max-width: 100% !important;
+  }
+  .logo-y-menu {
+    display: none;
+  }
+  .logo-y-menu-movil {
+    display: flex !important;
+    gap: 1rem;
+  }
+  .fila-superior-header {
+    display: none !important;
+  }
+  .contenido-central {
+    max-width: 96%;
+  }
+  .cuerpo-contenido {
+    padding: 0 10px !important;
+  }
+  .compartir-noticia {
+    padding: 20px 0 !important;
+  }
+  .wp-block-outermost-social-sharing.is-style-logos-only .outermost-social-sharing-link svg {
+    height: 1em;
+    width: 1em;
+}
+.columna-header .taxonomy-columna {
+	margin-left: 20px;	
+	}	
+	
+.columna-con-post-item-header img, .columna-con-post-item img {
+    width: 70% !important;
+    border: 4px solid #ededed !important; 
+}	
+.wp-block-site-logo.fixed-header {
+    height: 100% !important;
+    margin-top: 0 !important;
+}
+.wp-block-columns {
+	gap: 5px !important;
+}
+
+}
+
+.logo-y-menu .wp-block-site-logo {
+    display: flex;
+    justify-content: center; /* Centra el logo horizontalmente */
+    margin: 0 auto;
+}
+
+.wp-block-site-logo.fixed-header {
+    height: 70px;
+    padding-top: 0 !important;
+    display: flex;
+    align-items: center; /* Centra verticalmente la imagen reducida */
+}
+	
+.fixed-header img {
+    transform-origin: top center; /* La escala se aplica desde la parte superior */
+    margin-top: 0 !important;
+}
+
+.logo-y-menu .wp-block-site-logo img {
+    transition: transform 0.4s ease;
+}
+
+/* Transición para el logo */
+.logo-y-menu .wp-block-site-logo img {
+    transition: transform 0.4s ease;
+    transform-origin: center center; /* Escala desde el centro */
+}
+
+
+.busqueda-negra {
+    background-color: #000000;
+    color: white;
+    border-radius: 10px;
+    font-family: 'Droid Sans',sans-serif;
+    width: 200px;
+    margin-left: 20px !important;
+  }
+
+.busqueda-negra input {
+    color: #fff;
+    background-color: #000000;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.wp-block-search__button {
+    border-radius: 10px !important;
+    margin: 0;
+}
+
+:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) {
+	border: none !important;
+  padding: 0 !important;
+}
+
+  .top-menu {
+	  padding-bottom: 8px;
+	  padding-top: 8px;
+    text-transform: uppercase;
+    font-family: 'Roboto',Helvetica,Arial,Lucida,sans-serif;
+}
+  
+  .top-menu li {
+    margin: 0 15px;
+}
+
+.top-menu a:hover {
+  -webkit-transition: color .5s, text-decoration-color .5s, text-decoration-thickness .5s, text-underline-offset .5s;
+  transition: color .5s, text-decoration-color .5s, text-decoration-thickness .5s, text-underline-offset .5s;
+  color: #cf2e2e !important;
+  text-decoration: underline !important;
+  text-underline-offset: 9px !important; /* Distancia del subrayado */
+  text-decoration-thickness: 2px !important; /* Grosor del subrayado (opcional) */
+}
+
+/* CUERPO / CONTENIDO */
+.bloque-central {
+    width: 100%;
+    max-width: 1280px; /* Ajusta según tu diseño */
+    margin: 0 auto; /* Centrado */
+    position: relative; /* Para referencia */
+}
+
+.contenido-central {
+  padding-bottom: 30px;
+  padding-top: 15px;
+}
+
+.columnas-principales {
+  margin-bottom: 0;
+}
+
+/* BLOQUES PORTADA */
+.home a,
+.home a:visited,
+.home a:hover,
+.home a:active {
+  color: #000000;
+  text-decoration: none; /* Opcional */
+}
+
+.contenido-central h1,
+.contenido-central h2,
+.contenido-central h3,
+.contenido-central h4,
+.contenido-central h5,
+.contenido-central h6 {
+    font-family: 'Noto Serif SC', Georgia, "Times New Roman", serif !important;
+}
+
+.vcard {
+  font-family: 'Roboto',Helvetica,Arial,Lucida,sans-serif;
+  font-size: 11px;
+  padding-bottom: 10px;
+  color: rgba(0,0,0,.75);
+}
+
+/* PRUEBA ANTETÍTULO NOTICIAS PORTADA */
+.ante {
+  font-family: 'Roboto',Helvetica,Arial,Lucida,sans-serif;
+  font-size: 11px;
+  text-transform:uppercase;
+  padding-bottom: 1px;
+  color: rgba(0,0,0,.75);
+	
+}
+/* FIN PRUEBA ANTETÍTULO NOTICIAS PORTADA */
+
+/* PRUEBA SUBTITULO NOTICIAS PORTADA */
+.sub {
+	font-family:'Noto Serif SC', Georgia, "Times New Roman", serif;
+	font-size: 14px;
+	font-weight:normal;
+	line-height:1.1em;
+	letter-spacing:-0.5px;
+	margin-top:10px;
+	margin-bottom:15px;
+	color: rgba(0,0,0,.75);
+}
+/* FIN PRUEBA SUBTITULO NOTICIAS PORTADA */
+
+.vcard a {
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.contenido-portada .vcard a {
+  color: rgba(0,0,0,.75);
+}
+
+.vcard-autores a {
+  text-transform: uppercase;
+  color: rgba(0,0,0,.75);
+}
+
+.noticia-destacada h2 {
+  padding-bottom: 5px;
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.noticia-destacada-txt {
+  padding: 0 10px;
+}
+
+.titulo-vineta {
+	text-transform: uppercase;
+	font-size: 20px;
+	padding-bottom: 5px;
+	color: #cc0000;
+}
+
+
+/* Bloque carrusel de columnas */
+ .columna-contenido {
+    align-items: center;     
+    justify-content: center; 
+    text-align: center;      
+}
+
+ .columna-contenido h3 {
+	text-transform: uppercase;
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: normal
+}
+
+.columna-contenido h3 a {
+  color: #cc0000 !important;
+  text-decoration: none;
+  }
+
+ .columna-contenido h4 {
+  color: #000;
+  margin: 5px 0;
+}
+
+ .columna-contenido h4 a {
+  color: #000;
+ }
+
+ .columna-contenido .post-autor a {
+  color: #000;
+ }
+
+ .ultimo-post .post-autor {
+	font-family: 'Roboto',Helvetica,Arial,Lucida,sans-serif;
+	text-transform: uppercase;
+  font-size: 12px;
+}
+
+@media (min-width: 992px) {
+ .columna-con-post-item img {
+  width: 40% !important;
+	}}
+
+ .columna-con-post-item-header img {
+  width: 40%;
+}
+
+ .columna-con-post-item img,  .columna-con-post-item-header img {
+  height: 40%;
+  border-radius: 50%;
+  border: 8px solid #ededed;
+  display: block;
+  margin: 0px auto;
+  aspect-ratio: 1/1;
+  object-fit: cover; /* Recorta la imagen para que cubra el espacio sin deformarse */
+}
+
+.columna-con-post-item {
+    flex: 0 0 calc(25% - 0.75rem); /* 4 columnas, restando el gap */
+    box-sizing: border-box;
+}
+
+/* Mover las flechas a los lados y centrarlas verticalmente */
+.owl-carousel .owl-nav {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none; /* permite que los botones no bloqueen el scroll */
+    font-size: 4rem;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* Mostrar flechas al hacer hover en el carrusel */
+.owl-carousel:hover .owl-nav {
+    opacity: 0.7;
+}
+
+.owl-carousel .owl-nav button.owl-prev,
+.owl-carousel .owl-nav button.owl-next {
+    background: white !important;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    pointer-events: all;
+    border-radius: 5%;
+}
+
+.owl-carousel .owl-nav button:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.columnas-portada.owl-carousel {
+    position: relative;
+}
+
+/* Otros */
+.titulo-negro-borde {
+  border-bottom: #000000 1px solid;
+  width: 100%;
+  text-align: left;
+}
+
+.titulo-negro-parrafo {
+	color: #ffffff;
+	background: #000000;
+	font-family: 'Roboto', Helvetica, Lucida, sans-serif;
+  	padding: 5px;
+	text-transform: uppercase;
+	font-size: 14px;
+  	width: fit-content;
+  	text-align: left;
+}
+
+.columna-noticias-portada1 {
+	padding: 5px;
+  box-sizing: border-box;
+  border: 1px solid rgba(0,0,0,.1);
+	margin: 5px 0 15px 0;
+  /*margin: 20px 0;*/
+}
+
+.columna-noticias-portada1 .wp-block-post {
+	padding: 15px 10px 0 15px;
+  border-bottom: 1px solid rgba(0,0,0,.1);
+  margin-bottom: 0;
+  padding-bottom: 7px;
+}
+
+.columna-noticias-portada1 .wp-block-post:last-child {
+  border-bottom: none;
+} 
+
+.columna-noticias-portada1 .wp-block-columns {
+	margin-bottom: 0;
+}
+
+.wp-block-query figure {
+  margin: 0 auto;
+  display: block;
+}
+
+/* FOOTER / PIE GLOBAL */
+.footer-columnas {
+  margin-bottom: 0px;
+  padding: 15px 0;
+  font-family: 'Roboto',Helvetica,Arial,Lucida,sans-serif;
+  font-size: 11px;
+  font-weight: bolder;
+  -moz-osx-font-smoothing: grayscale;
+  color: rgba(255,255,255,0.79);
+}
+
+.footer-columnas .wp-block-social-links {
+  margin: 0 0 15px 0;
+}
+
+/* CONTENIDO */
+
+.single-post h1 {
+  margin-bottom: 10px;
+}
+
+.single-post .subtitulo {
+  margin-bottom: 20px;
+}
+
+.cuerpo-contenido {
+	padding: 0 30px;
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.1);
+  border: none;
+}
+
+.page .cuerpo-contenido {
+	margin-bottom: -10px;
+  border-top: #cf2e2e solid 5px;
+}
+
+
+.contenido-noticia {
+	font-family: 'Noto Serif SC',Georgia,"Times New Roman",serif;
+	font-size: 17px;
+	line-height: 1.6em;
+	letter-spacing: -0.2px;
+	color: #000000;
+	text-align: left;
+}
+
+blockquote {
+	border-left: .25em solid;
+	margin-left: 1.75em;
+	padding-left: 1em;
+  overflow-wrap: break-word;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(0,0,0,.5);
+  font-style: italic;
+  line-height: 1.4em;
+}
+
+.wp-singular .antetitulo {
+  margin-bottom: -15px;
+}
+
+.antetitulo {
+  margin-top: 20px;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  font-family: Roboto,Helvetica,Arial,sans-serif;
+  font-size: 14px;
+  line-height: 1.3em;
+  font-style: normal;
+}
+
+.columna-header:has(.taxonomy-columna), .columna-header-principal {
+	border-top: 3px solid;
+  border-bottom: 1px solid;
+  border-color: #ededed;
+  padding: 5px 0;
+}
+
+.columna-header a, .columna-header-principal a {
+	text-decoration: none;
+  color: #000000;
+}
+
+.columna-header-principal {
+	margin-bottom: 20px !important;
+}	
+
+.meta-noticia {
+	text-decoration: none;
+  color: #000000;
+}
+
+.img-entrada {
+  margin: 6px 0;
+}
+
+figcaption  {
+	font-family: Roboto,Helvetica,Arial,sans-serif;
+  font-style: normal;
+  font-size: 13px;
+  text-align: center;
+  color: grey;
+}
+
+.descripcion-autores {
+	background-color: #e5e5e5;
+	padding: 1px 16px;
+  margin-bottom: 10px;
+}
+
+.compartir-noticia {
+  font-family: Roboto,Helvetica,Arial,sans-serif;
+  font-style: normal;
+  margin: 40px;
+  padding: 30px;
+  border-top: 1px solid #e5e5e5;
+  color: rgba(0,0,0,.6);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.etiquetas {
+  font-family: Roboto,Helvetica,Arial,sans-serif;
+  font-style: normal;
+  font-size: 13px;
+  margin: 30px 0;
+	line-height: 2;
+
+}
+
+.boton-negro {
+  font-family: Roboto,Helvetica,Arial,sans-serif;
+  outline: none;
+  display: inline-block;
+  background: black;
+  padding: 10px 12px;
+  border-radius: 3px;
+  color: white;
+  text-transform: uppercase;
+}
+
+.columna-lateral a {
+  font-family: 'Noto Serif SC',serif;
+  font-size: 15px !important;
+  line-height: 1.1em;
+  color: #000000;
+}
+
+.columna-lateral ul {
+  list-style-type: none; /* Remove bullets */
+  padding: 10px; /* Remove padding */
+  margin-bottom: 15px; /* Remove margins */
+  border: 1px solid #ededed;
+  padding: 20px 10px 10px 10px;
+  margin-top: 0;
+}
+
+.columna-lateral li {
+  padding-bottom: 10px;
+  padding-left: 5px;
+}
+
+.columna-lateral h2 {
+  letter-spacing: 0px !important;
+  color: #000000 !important;
+  background: #ededed !important;
+  border-top-left-radius: 3px;
+  border-top-right-radius: 3px;
+  padding: 15px 20px;
+  font-size: 16px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.columna-lateral .wp-block-latest-posts {
+  border: 1px solid #ededed;
+  padding: 10px;
+  margin-top: 0;
+}
+
+.columna-lateral .wp-block-latest-posts li {
+  border-bottom: 1px solid #ededed;
+  padding: 10px 0;
+  overflow: hidden;
+}
+
+.columna-lateral .wp-block-latest-posts li:last-child {
+    border-bottom: none !important;
+}
+
+/* Estilo cuando NO hay términos (si el contenedor está vacío) */
+.etiquetas:not(:has(.taxonomy-post_tag)) {
+    display: none; /* Opción 1: Ocultar completamente */
+    /* O alternativamente: */
+    border: none !important;
+    padding: 0 !important;
+}
+
+.etiquetas a {
+  background-color: transparent;
+	border: 1px solid #e5e5e5;
+	border-radius: 3px;
+	padding: 4px 8px;
+	transition: background .15s ease;
+  text-decoration: none;
+}
+
+.etiquetas a:hover {
+  background-color: rgb(244, 244, 244);
+}
+
+.asterisco-autor {
+  color: #444;
+}
+
+/* ARCHIVOS */
+.archive h1 {
+  line-height: 24px;
+  margin: 10px 0 30px;
+  font-family: 'Noto Serif SC',Georgia,"Times New Roman",serif;
+  font-style: normal;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  font-size: 26px;
+  color: rgba(0,0,0,.75);
+}
+
+.archive h2 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.archive h2 a {
+  color: black;
+}
+
+.columnas-archivos {
+  border-bottom: 1px solid;
+  border-color: #ededed;
+  padding-bottom: 10px;
+}
+
+.wp-block-post-excerpt__more-text {
+  font-family: Roboto,Helvetica,Arial,sans-serif;
+  outline: none;
+  display: inline-block;
+  background: black;
+  padding: 10px 12px;
+  border-radius: 3px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 12px;
+  margin-top: 20px !important;
+  font-weight: bold; 
+}
+
+.wp-block-post-excerpt__more-text a {
+  color: white;
+}
+
+/* Fondo blanco en el editor */
+.edit-post-visual-editor, 
+.edit-post-visual-editor .block-editor-writing-flow {
+    background-color: white !important;
+}
+
+/* Asegurar que los bloques también tengan fondo blanco */
+.block-editor-block-list__layout {
+    background-color: white !important;
+}
+
+.redes-autor {
+  margin: -15px 0 15px 0;
+}
+
+/* Botón Bluesky */
+.bsky-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #1d4075;
+  color: white;
+  text-decoration: none;
+  padding: 2px 10px;
+  border-radius: 6px;
+	font-size: 0.8rem;
+  font-weight: bold;
+  font-family: sans-serif;
+  transition: background-color 0.2s;
+}
+
+.bsky-button:hover {
+  background-color: #1d4075;
+	color: white;
+	text-decoration: bold;
+}
+
+.bsky-icon {
+  width: 20px;
+  height: 20px;
+}

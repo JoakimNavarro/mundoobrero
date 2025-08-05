@@ -1,0 +1,10 @@
+{
+  "apiVersion": 2,
+  "name": "mundoobrero/hola-mundo",
+  "title": "Hola Mundo",
+  "category": "widgets",
+  "icon": "smiley",
+  "description": "Un bloque que muestra 'hola mundo'.",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css"
+}

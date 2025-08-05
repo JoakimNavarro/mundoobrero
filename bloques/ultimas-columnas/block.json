@@ -1,0 +1,12 @@
+{
+  "apiVersion": 2,
+  "name": "mundoobrero/ultimas-columnas",
+  "title": "Últimas Columnas",
+  "category": "widgets",
+  "icon": "list-view",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}
